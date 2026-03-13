@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — James Carpio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=IBM+Plex+Mono:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!--LOADER-->
+  <div id="loader">
+    <div class="loader-text">
+      <span class="loader-fill">LOADING</span>
+    </div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast">✓ Message received — I'll get back to you soon!</div>
+
+  <!-- MARQUEE BANNER-->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Vibe Coder</span><span>BSCS Student</span><span>UI Designer</span><span>Gwapoo</span>
+      <span>Vibe Coder</span><span>BSCS Student</span><span>UI Designer</span><span> Gwapoo</span>
+      <span>Vibe Coder</span><span>BSCS Student</span><span>UI Designer</span><span> Gwapoo</span>
+      <span>Vibe Coder</span><span>BSCS Student</span><span>UI Designer</span><span> Gwapoo</span>
+    </div>
+  </div>
+
+  <!-- NAVIGATION-->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">JAMES <em>CARPIO</em></a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#projects">My Projects</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Mobile hamburger button -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- SECTION 1 — HOME -->
+  <section id="home">
+
+    <!-- Left: Headline & CTA -->
+    <div class="home-left">
+      <div>
+        <p class="home-eyebrow">👋 Welcome to my portfolio</p>
+        <h3 class="home-headline">
+          I'm A FULL<br>STACK
+          <span class="italic-line">Developer</span>
+          <span class="highlight">&amp; Designer</span>
+        </h3>
+      </div>
+      <div class="home-bottom">
+        <p class="home-desc">
+          Hi! I'm James Klinton A. Carpio a passionate BSSC student who loves crafting clean, functional,
+          and visually compelling web experiences. I turn ideas into reality through
+          thoughtful design and solid code.
+        </p>
+        <div class="home-cta-row">
+          <a href="#projects" class="btn btn-solid">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Say Hello →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Photo -->
+    <div class="home-right">
+      <div class="home-status">
+        <div class="status-dot"></div>
+        <span>Available for work</span>
+      </div>
+      <div class="photo-shadow"></div>
+      <div class="home-photo-frame">
+        <div class="photo-placeholder">
+          <img src="carpio_selfie.jpg" alt="Your Name">
+          <h1><p><br>Feeling Gwapo Yarn!</p></h1>
+        </div>
+      </div>
+      <div class="home-right-label">PORTFOLIO</div>
+    </div>
+
+  </section>
+
+  <!-- SECTION 2 — MY PROJECTS -->
+  <section id="projects">
+
+    <div class="projects-header">
+      <h2 class="projects-title reveal">
+        My <br><em>Projects</em>
+      </h2>
+      <span class="projects-count reveal delay-1">5 Works Total</span>
+    </div>
+
+    <div class="projects-list">
+
+      <!-- Project 01 -->
+      <div class="project-row reveal">
+        <div class="project-num-col">01</div>
+        <div class="project-main-col">
+          <div class="project-row-tags">
+            <span class="proj-tag rust">HTML</span>
+          </div>
+          <h3 class="project-row-name">HTML TABLE NAVIGATION</h3>
+          <p class="project-row-desc">
+            This HTML table layout demonstrates how content can be structured and aligned systematically using rows and columns that has navigation in each columns, forming the foundation of organized web design.
+          </p>
+        </div>
+        <div class="project-img-col">
+          <div class="proj-img-wrap">
+            <img src="html_navigation.png" alt="">
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 02 -->
+      <div class="project-row reveal delay-1">
+        <div class="project-num-col">02</div>
+        <div class="project-main-col">
+          <div class="project-row-tags">
+            <span class="proj-tag">FIGMA</span>
+          </div>
+          <h3 class="project-row-name">HEALINK APP PROTOTYPE</h3>
+          <p class="project-row-desc">
+            HealLink connects patients with doctors through teleconsultations, manages health records,
+             tracks prescriptions and lab results, locates nearby clinics, and provides an affordable 
+             drug marketplace with emergency support for accessible, convenient healthcare anytime.
+          </p>
+        </div>
+        <div class="project-img-col">
+          <div class="proj-img-wrap">
+            <img src="healink_app.png" alt="">           
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 03 -->
+      <div class="project-row reveal delay-2">
+        <div class="project-num-col">03</div>
+        <div class="project-main-col">
+          <div class="project-row-tags">
+            <span class="proj-tag">JAVA</span>
+            <span class="proj-tag">MySQL</span>
+          </div>
+          <h3 class="project-row-name">STUDENT RECORD DATABASE</h3>
+          <p class="project-row-desc">
+            This Java Student Form application allows users to add, store, and display student records
+             including name and course using a graphical interface connected to a MySQL database for
+              organized data management.
+          </p>
+        </div>
+        <div class="project-img-col">
+          <div class="proj-img-wrap">
+            <img src="data_base.png" alt="">
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 04 -->
+      <div class="project-row reveal">
+        <div class="project-num-col">04</div>
+        <div class="project-main-col">
+          <div class="project-row-tags">
+            <span class="proj-tag">C++(arduino)</span>
+          </div>
+          <h3 class="project-row-name">ESP32 ROBOT CAR</h3>
+          <p class="project-row-desc">
+            The ESP32-CAM Robot Car is a low-cost wireless robotic vehicle that streams live video and 
+            allows remote control via Wi-Fi. It is ideal for surveillance, monitoring, robotics learning,
+             and IoT experimentation.
+          </p>
+        </div>
+        <div class="project-img-col">
+          <div class="proj-img-wrap">
+            <img src="arduino.jpg" alt="">
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 05 -->
+      <div class="project-row reveal delay-1">
+        <div class="project-num-col">05</div>
+        <div class="project-main-col">
+          <div class="project-row-tags">
+            <span class="proj-tag">ADOBE PHOTOSHOP</span>
+          </div>
+          <h3 class="project-row-name">ANIME WALLPAPER</h3>
+          <p class="project-row-desc">
+            My first graphic design of an anime character using adobe photoshop
+          </p>
+        </div>
+        <div class="project-img-col">
+          <div class="proj-img-wrap">
+            <img src="ichigo.png" alt="">
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /projects-list -->
+
+  </section>
+
+  <!-- SECTION 3 — ABOUT ME -->
+  <section id="about">
+
+    <span class="section-label reveal">03 — The Person Behind The Code</span>
+
+    <div class="about-grid">
+
+      <!-- Left column: title + photo -->
+      <div>
+        <h2 class="about-left-title reveal">
+          About<br><span class="accent">Me</span>
+        </h2>
+        <div class="about-photo-box reveal delay-1">
+          <img src="carpio_selfie.jpg" alt="Your Name">
+          <div class="about-photo-corner"></div>
+          <div class="about-photo-corner2"></div>
+        </div>
+      </div>
+
+      <!-- Right column: bio + details + skills -->
+      <div class="about-right">
+
+        <p class="about-bio-text reveal">
+          Hey there! I'm a 2nd-year BSCS student with a deep passion for web development
+          and user interface design. I started coding out of pure curiosity and it quickly
+          became something I love doing every single day.
+        </p>
+        <p class="about-bio-text reveal delay-1" style="margin-top:1.2rem">
+          I believe great software is both science and art — it should work flawlessly
+          and feel intuitive. Whether I'm building a backend system or fine-tuning a
+          pixel, I put the same level of care into everything I create.
+        </p>
+        <p class="about-bio-text reveal delay-2" style="margin-top:1.2rem">
+          Outside of coding, you'll find me listening to lo-fi music, playing mobile games,
+          binge-watching tech YouTube, or brainstorming my next project idea over a cup
+          of coffee ☕
+        </p>
+
+        <!-- Personal details table -->
+        <div class="about-details reveal delay-2">
+          <div class="detail-row">
+            <span class="detail-key">Full Name</span>
+            <span class="detail-val">James Klinton A. Carpio</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-key">Course</span>
+            <span class="detail-val">Bachelor of Science in Computer Science</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-key">School</span>
+            <span class="detail-val">Northen Eastern Mindanao Surigao University</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-key">Year Level</span>
+            <span class="detail-val">2nd Year</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-key">Location</span>
+            <span class="detail-val">Philippines 🇵🇭</span>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="skills-section reveal delay-3">
+          <h4>Tech Stack &amp; Tools</h4>
+          <div class="skills-wrap">
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">PHP</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Git &amp; GitHub</span>
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">VS Code</span>
+            <span class="skill-pill">Adobe Photoshop</span>
+          </div>
+        </div>
+
+        <!-- Animated counters -->
+        <div class="about-fun-facts reveal delay-3" style="margin-top:3rem">
+          <div class="fun-fact">
+            <span class="fun-fact-num" data-target="5">0</span>
+            <span class="fun-fact-label">Projects</span>
+          </div>
+          <div class="fun-fact">
+            <span class="fun-fact-num" data-target="2">0</span>
+            <span class="fun-fact-label">Years Coding</span>
+          </div>
+          <div class="fun-fact">
+            <span class="fun-fact-num" data-target="2">0</span>
+            <span class="fun-fact-label">Year Level</span>
+          </div>
+        </div>
+
+      </div><!-- /about-right -->
+    </div><!-- /about-grid -->
+
+  </section>
+
+  <!-- SECTION 4 — CONTACT -->
+  <section id="contact">
+
+    <div class="contact-header-row">
+      <h2 class="contact-big-title reveal">
+        Let's<br>
+        <span class="italic">Work Together</span>
+      </h2>
+      <p class="reveal delay-1" style="font-family:var(--mono);font-size:0.8rem;color:#5a4a35;max-width:280px;line-height:1.8">
+        Open to collaborations, freelance projects, internship opportunities, or just a friendly chat. Reach out!
+      </p>
+    </div>
+
+    <div class="contact-layout">
+
+      <!-- ─── Contact Form (FormSubmit) ─── -->
+      <div>
+        <form action="https://formsubmit.co/jamesklintonarrezacarpio@gmail.com" method="POST">
+
+          <!-- FormSubmit hidden config fields -->
+          <input type="hidden" name="_captcha"     value="false">
+          <input type="hidden" name="_subject"     value="✉️ New message from your portfolio!">
+          <input type="hidden" name="_template"    value="table">
+          <!-- Remove the line below once you have a live "thank you" page -->
+
+          <div class="form-field reveal">
+            <label>Your Name</label>
+            <input type="text"  name="name"    placeholder="James Klinton A. Carpio" required/>
+          </div>
+          <div class="form-field reveal delay-1">
+            <label>Email Address</label>
+            <input type="email" name="email"   placeholder="your email" required/>
+          </div>
+          <div class="form-field reveal delay-2">
+            <label>Subject</label>
+            <input type="text"  name="subject" placeholder="I want to collaborate!"/>
+          </div>
+          <div class="form-field reveal delay-3">
+            <label>Message</label>
+            <textarea name="message" placeholder="Tell me about your project or idea..." required></textarea>
+          </div>
+          <div class="form-submit reveal delay-4">
+            <button type="submit" class="btn btn-solid" id="submitBtn">Send Message →</button>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Social Media / Contact Links -->
+      <div class="socials-panel">
+        <h3 class="reveal">Find me on<br>these platforms</h3>
+
+        <div class="social-list">
+
+          <a href="mailto:jamesklintonarrezacarpio@gmail.com" target="_blank" class="social-card reveal delay-1">
+            <div class="social-icon-box">✉</div>
+            <div class="social-text">
+              <span class="social-name">Email</span>
+              <span class="social-handle">jamesklintonarrezacarpio@gmail.com</span>
+            </div>
+            <span class="social-arrow">→</span>
+          </a>
+
+          <a href="https://www.facebook.com/clinton.carpio.2024" target="_blank" class="social-card reveal delay-2">
+            <div class="social-icon-box">ⓕ</div>
+            <div class="social-text">
+              <span class="social-name">Facebook</span>
+              <span class="social-handle">Clinton Carpio</span>
+            </div>
+            <span class="social-arrow">→</span>
+          </a>
+
+          <a href="https://www.instagram.com/carpio355366/" target="_blank" class="social-card reveal delay-3">
+            <div class="social-icon-box">📷</div>
+            <div class="social-text">
+              <span class="social-name">Instagram</span>
+              <span class="social-handle">@carpio355366</span>
+            </div>
+            <span class="social-arrow">→</span>
+          </a>
+
+          <a href="https://github.com/James355366" target="_blank" class="social-card reveal delay-3">
+            <div class="social-icon-box">🐱</div>
+            <div class="social-text">
+              <span class="social-name">Github</span>
+              <span class="social-handle">James355366</span>
+            </div>
+            <span class="social-arrow">→</span>
+          </a>
+
+          <a href="tel:+639123456789" class="social-card reveal delay-4">
+            <div class="social-icon-box">📞</div>
+            <div class="social-text">
+              <span class="social-name">Phone / Viber / WhatsApp</span>
+              <span class="social-handle">09123456789</span>
+            </div>
+            <span class="social-arrow">→</span>
+          </a>
+
+        </div><!-- /social-list -->
+      </div><!-- /socials-panel -->
+
+    </div><!-- /contact-layout -->
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="foot-logo">JAMES CARPIO <em>PORTFOLIO</em></div>
+    <p>BSCS Student · Web Developer · Philippines 🇵🇭</p>
+    <p class="foot-made">Made with <span>♥</span> using pure HTML, CSS &amp; JS — </p>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
